@@ -1,0 +1,17 @@
+{
+  "name": "naotradersdotcom",
+  "version": "1.0.0",
+  "description": "Derivexx",
+  "scripts": {
+    "build": "node scripts/configure-deriv-oauth.js && node scripts/configure-deriv-referral.js",
+    "predev": "node scripts/configure-deriv-referral.js",
+    "dev": "serve -s . -l 3000",
+    "prestart": "node scripts/configure-deriv-referral.js",
+    "start": "serve -s . -l 3000",
+    "preserve": "node scripts/configure-deriv-referral.js",
+    "serve": "serve -s . -l 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
